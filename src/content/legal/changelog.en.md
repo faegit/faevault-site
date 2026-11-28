@@ -14,6 +14,8 @@ This changelog records features and fixes for the FAEVault Android client only. 
 
 ## 4.6.15 - 2026-11-28
 
+- Select single-, two-, or three-column home layouts from one shared dropdown.
+- Fix the initial drag jump after long-pressing home cards in two- and three-column layouts. Replace account action icons with Rename and Soft delete text buttons, with localized labels.
 - Use colored outline category icons on neutral gray backgrounds and remove page-header icon backgrounds. Restore the home header gap and use opaque theme blue for the add button.
 - Choose two or three home columns from the shared dropdown. Align category names and counts, with drag sorting available in three-column mode.
 - Move Check now below the security summary, disable it while scanning or when data is unavailable, and remove numeric progress text while retaining the ring and progress bar.
