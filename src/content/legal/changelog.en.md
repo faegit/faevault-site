@@ -12,6 +12,15 @@ This changelog records features and fixes for the FAEVault Android client only. 
 
 ---
 
+## 4.6.15 - 2026-11-28
+
+- Theme switching now expands from a feathered circle at the top center when entering dark mode and recedes when returning to light mode. System-follow mode detects the active system theme correctly.
+- Menus, the search field, and dragged home cards share a frosted surface with softer shadows. The light-theme background and disabled text-button colors are adjusted to match.
+- Long-pressing a home category without moving keeps the card in place and restores the normal press state. Shadows and opacity transition more naturally on drop, and the bottom navigation no longer shows an extra ripple on the selected tab.
+- Add shared page icons and instrumentation tests for glass shadow layers and the unlock text button.
+
+---
+
 ## 4.6.14 - 2026-11-22
 
 - Press and hold to play GIFs, animated WebP images, and Motion Photos with embedded MP4 video. Release to return to the still image. Playable photos show a LIVE badge, and backups retain the original attachments.
