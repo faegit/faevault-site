@@ -14,6 +14,9 @@ This changelog records features and fixes for the FAEVault Android client only. 
 
 ## 4.6.15 - 2026-11-28
 
+- Use colored outline category icons on neutral gray backgrounds and remove page-header icon backgrounds. Restore the home header gap and use opaque theme blue for the add button.
+- Choose two or three home columns from the shared dropdown. Align category names and counts, with drag sorting available in three-column mode.
+- Move Check now below the security summary, disable it while scanning or when data is unavailable, and remove numeric progress text while retaining the ring and progress bar.
 - Restore saturated, single-color category icon backgrounds with corner dots; tighten the home add-menu shadow, use theme blue for selected navigation icons, and reduce spacing between home and secondary list entries.
 - Restore the frosted capsule home actions, wait for the appearance menu to close before switching themes, strengthen menu shadows, and soften category icon backgrounds.
 - Theme switching now expands from a feathered circle at the top center when entering dark mode and recedes when returning to light mode. System-follow mode detects the active system theme correctly.
