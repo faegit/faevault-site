@@ -14,6 +14,10 @@ This changelog records features and fixes for the FAEVault Android client only. 
 
 ## 4.6.15 - 2026-11-28
 
+- Password masks now have a 16dp minimum font size while still honoring system font scaling and the platform password transformation's selection, accessibility, and copy protections. Applies to unlock, restore, editor, WebDAV, password change, and backup import/export fields.
+- System font size and bold-text preferences now also affect explicit heading weights, monospace content, and the alphabet sidebar; settings titles use SemiBold.
+- The unlock wait animation pulses three vertices of an inverted triangle and connects them counterclockwise in place on success, inside a fixed 44dp rounded square. Add unit tests for equilateral geometry and pulse bounds.
+- Entry lists, details, editor, and trash now share monochrome outline category icons without circular backgrounds. Add nine outline icon resources and instrumentation tests for password mask sizing and system typography.
 - Select single-, two-, or three-column home layouts from one shared dropdown.
 - Fix the initial drag jump after long-pressing home cards in two- and three-column layouts. Replace account action icons with Rename and Soft delete text buttons, with localized labels.
 - Use colored outline category icons on neutral gray backgrounds and remove page-header icon backgrounds. Restore the home header gap and use opaque theme blue for the add button.
