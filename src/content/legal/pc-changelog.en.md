@@ -12,6 +12,25 @@ Only records features and fixes for the FAEVault desktop client. Android client 
 
 ---
 
+## 5.0.0 - 2026-12-03
+
+### Added and improved
+- Cloud sync now publishes a split vault: the remote keeps a small authenticated head, while encrypted data is stored as immutable, content-addressed objects, so appends no longer re-upload the whole vault. Readers map the split objects back onto logical PMV offsets, sharing one read model with single-file vaults.
+- Import a vault directly from the cloud: choose a cloud folder or WebDAV, enter the password and an optional certificate fingerprint, then download, verify and import. Changed authentication heads, empty folders and upgraded vaults produce explicit prompts without overwriting the local vault.
+- Opt-in LAN auto-sync station: broadcasts signed with Ed25519 and encrypted with AES-GCM, discovers authorized devices in the background, and shows the number of online authorized devices on the sync page.
+- Automatic cloud sync now checks network availability, skips offline rounds while keeping pending changes, ignores manual failures in the automatic failure count, and pauses immediately on fatal errors with the real reason recorded.
+- The theme mode control in settings is now a feathered ball that expands or retracts from the current system light/dark state.
+
+### Fixed
+- WebDAV publishing uses a staged PUT plus atomic MOVE: content is written to a checksum-named staging file and verified before replacing the live file. Providers without atomic replace fail closed instead of overwriting the live vault, and weak-ETag providers verify remote identity before writing.
+- Removed the WebDAV LAN/remote dual-link and failover state machine, keeping a single address and certificate fingerprint so two paths cannot diverge.
+- Biometric and Passkey unlock now expose only the PMVE RootKey; the auto-sync worker reopens the local vault from that key, matching Android session semantics and avoiding empty-password "wrong master password" errors.
+- Cloud credentials remain encrypted field-by-field with AES-GCM and bound to the provider and vault; moving any field makes decryption fail closed.
+- Sync and settings pages now render target state, failure counts and automatic-sync pause reasons consistently, with complete Chinese and English copy.
+- Added tests for the split format, cloud import, WebDAV atomic replace, LAN announcements, auto-sync scheduling and UI regressions.
+
+---
+
 ## 4.6.8 - 2026-10-09
 
 ### Improved and fixed
