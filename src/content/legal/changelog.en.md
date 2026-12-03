@@ -12,6 +12,24 @@ This changelog records features and fixes for the FAEVault Android client only. 
 
 ---
 
+## 5.0.0 - 2026-12-03
+
+### Added
+- Split cloud publishing: the authenticated head and immutable encrypted data objects are uploaded separately, with data addressed by content digest, so appends no longer re-upload the whole vault. Single-file and split vaults share one logical PMV read model.
+- Atomic publishing to cloud drives (SAF): the full payload is written to a digest-named staging object and verified byte-for-byte, the previous revision is renamed to a history generation, and the staging object is renamed into place. Rename failures roll back, and unsupported folder capabilities fail closed instead of streaming over the live file.
+- Import from cloud: choose a cloud folder, enter the password and an optional certificate fingerprint, then download and import. Changed heads, missing vaults and upgraded vaults produce explicit prompts.
+- Cloud transfer stages retry automatically (0/150/400 ms) without reusing unverified downloads, re-selecting the remote when needed.
+- LAN device discovery: online announcements are signed with Ed25519 and encrypted with AES-GCM, letting authorized devices discover and auto-sync on the local network.
+- Each cloud target (Drive/WebDAV) keeps its own state while the local PMV still has a single operation owner; settings now show LAN auto-sync and the number of online authorized devices.
+
+### Fixed
+- Device sync authorization copy now says the authorization lasts until revoked in device management instead of claiming it is valid for one sync; transfer-station copy now refers to QR-code connection.
+- Unified entry and module icons, font sizes and weights, theme animations and frosted-glass styling; added unit tests for category header colors, input restrictions and drag hit testing.
+- Updated the hardcoded-Chinese baseline, UiText copy and English translations.
+- Fixed WebDAV atomic-replace and split-read edge cases, and added cloudSplitHeaderSha256 verification to the cross-platform store_interop vectors.
+
+---
+
 ## 4.6.15 - 2026-11-28
 
 - Password masks now have a 16dp minimum font size while still honoring system font scaling and the platform password transformation's selection, accessibility, and copy protections. Applies to unlock, restore, editor, WebDAV, password change, and backup import/export fields.
