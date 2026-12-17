@@ -12,6 +12,27 @@ This changelog records features and fixes for the FAEVault Android client only. 
 
 ---
 
+## 5.0.3 - 2026-12-16
+
+- Expand the authorized devices window and improve device management and scanning.
+- Refine unlock, navigation, and card animations for smoother interaction.
+- Improve passkey, autofill, and synchronization compatibility and reliability.
+
+## 5.0.2 - 2026-12-08
+
+- Add device codes and pre-authorization: show this device's code (QR or text) under Authorized devices; another device can scan or paste it, match the short fingerprint, and receive read-write authorization without both devices being online at the same time.
+- Add an add-device screen showing the other device's name, platform, and monospaced fingerprint; adding requires ticking "I have matched the fingerprint". If the device ID already exists with a different public key, a second confirmation is required before replacing it.
+- Pre-authorized devices appear as "Pre-authorized · not connected yet" with their fingerprint and can be removed at any time.
+- LAN sync and file-transfer QR codes now include the host name, platform, and public-key short fingerprint (`dn`/`dp`/`dfp`, display only); after scanning or pasting an address, a "Connecting to X (fingerprint Y)" confirmation appears first. Older QR codes keep the previous direct-connect behaviour.
+- LAN import also shows the host identity confirmation before connecting.
+- Fix re-authorization not refreshing the in-memory session, which could make the next save hit a stale sequence.
+- Fix the card "scan" action bypassing the two-photo limit: the button is now disabled at the limit, and the camera path shares the same limit as the gallery picker.
+
+## 5.0.1 - 2026-12-07
+
+- Manage the app and multiple websites together under External associations, with individual copy actions in login details.
+- Improve passkey request compatibility and error handling, including a clear message when a passkey already exists.
+
 ## 5.0.0 - 2026-12-03
 
 ### Added
