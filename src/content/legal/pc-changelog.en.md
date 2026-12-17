@@ -12,6 +12,19 @@ Only records features and fixes for the FAEVault desktop client. Android client 
 
 ---
 
+## 5.0.2 - 2026-12-17
+
+- Add device codes and pre-authorization: show and copy this device's code (QR or text) under Authorized devices; another device can scan or paste it, match the short fingerprint, and receive read-write authorization without both devices being online at the same time.
+- Add an add-device dialog that accepts a pasted code or an image scan, shows the other device's name, platform, and monospaced fingerprint, and requires ticking "I have matched the fingerprint". If the device ID already exists with a different public key, a second confirmation is required before replacing it.
+- LAN sync and file-transfer QR codes now include the host name, platform, and public-key short fingerprint (`dn`/`dp`/`dfp`, display only); scanning or pasting an address first shows "Connecting to X (fingerprint Y)".
+- LAN import also shows the host identity confirmation before connecting.
+- Older sync QR codes without identity fields keep the previous direct-connect behaviour.
+
+## 5.0.1 - 2026-12-07
+
+- Manage programs and multiple websites under External associations and view app package names synced from Android.
+- Improve heading hierarchy, dividers, and spacing in the secondary sidebar.
+
 ## 5.0.0 - 2026-12-03
 
 ### Added and improved
