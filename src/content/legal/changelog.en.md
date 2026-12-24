@@ -12,6 +12,14 @@ This changelog records features and fixes for the FAEVault Android client only. 
 
 ---
 
+## 5.0.4 - 2026-12-24
+
+- Add patterned passwords and random passphrases with customizable group formats, separators, and word lists. Highlight digits in the theme primary color and special characters in green.
+- Improve module reordering, date/time and website editing, and tighten module header action spacing.
+- Move Markdown import to the header. Enlarge the editor and let it grow with content up to a maximum height, then scroll within the field.
+- Keep the unlock waiting animation at a constant speed and enter the main screen directly on success. Fix the position of entry long-press menus.
+- Refine password display, dialog button layouts, navigation, and scrolling, and correct the authorized-device count.
+
 ## 5.0.3 - 2026-12-16
 
 - Expand the authorized devices window and improve device management and scanning.
