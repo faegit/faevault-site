@@ -14,23 +14,12 @@ This changelog records features and fixes for the FAEVault Android client only. 
 
 ## 5.1.0 - 2026-12-27
 
-### Changes
-- fix: stabilize header dot pattern and soften list tag colors
-- feat: polish detail association cards and home header visuals
-- fix: show linked autofill category without role concatenation
-- feat: use tinted variant cards with title capsules and dedupe OTP subtitle
-- feat: add theme-aware shadow to detail hero card
-- fix: wrap entry detail tags across lines
-- feat: remove hero and tag outlines on entry detail
-- feat: refine detail hero and association card visuals
-- fix: remove web badge and align detail card feedback
-- feat: refine entry detail external association cards
-- fix: complete Drive vault association and refine cloud sync UI
-- feat: use solid privacy cover and theme-aware window background
-- feat: unify Drive and WebDAV cloud sync engine
-- feat: unify Haze blur surfaces and batch tag selection
-- feat: add backdrop recede for home add menu
-- feat: refine popups, module icons and scan UI
+- Show a single progress bar for cloud drive and WebDAV sync. Progress no longer moves backward when switching stages or retrying a transfer.
+- Fix the transfer page so it immediately reflects changes when you link or unlink a cloud vault, without having to reopen the page.
+- When background privacy is enabled, cover the app with solid white in light mode or solid black in dark mode as it moves to the background.
+- Improve batch tag selection, match tag colors across entry lists and details, and wrap tags onto additional lines when needed.
+- Refine linked app, website, and autofill suggestion cards in entry details. Simplify category labels and remove repeated text from one-time password subtitles.
+- Improve the dot pattern on the home header, soften the background behind the home “+” menu, and make frosted glass consistent across popups. Refresh the scanner layout and module icons.
 
 ## 5.0.4 - 2026-12-24
 

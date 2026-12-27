@@ -14,23 +14,12 @@ order: 0
 
 ## 5.1.0 - 2026-12-27
 
-### 变更
-- fix: stabilize header dot pattern and soften list tag colors
-- feat: polish detail association cards and home header visuals
-- fix: show linked autofill category without role concatenation
-- feat: use tinted variant cards with title capsules and dedupe OTP subtitle
-- feat: add theme-aware shadow to detail hero card
-- fix: wrap entry detail tags across lines
-- feat: remove hero and tag outlines on entry detail
-- feat: refine detail hero and association card visuals
-- fix: remove web badge and align detail card feedback
-- feat: refine entry detail external association cards
-- fix: complete Drive vault association and refine cloud sync UI
-- feat: use solid privacy cover and theme-aware window background
-- feat: unify Drive and WebDAV cloud sync engine
-- feat: unify Haze blur surfaces and batch tag selection
-- feat: add backdrop recede for home add menu
-- feat: refine popups, module icons and scan UI
+- 云端硬盘和 WebDAV 同步统一显示一条总进度，切换传输阶段或重试时进度不再回退。
+- 修复关联或解除关联云端保险库后，传输页未及时更新的问题，无需重新打开页面即可查看最新状态。
+- 开启后台隐藏后，应用切至后台时会随浅色或深色主题显示纯白或纯黑遮罩。
+- 优化批量选择标签的操作，统一条目列表与详情页的标签配色，详情页标签过多时自动换行。
+- 调整详情页的关联应用、网址和自动填充候选卡片，简化分类信息，去除动态码副标题中的重复内容。
+- 优化主页顶部卡片的点阵显示，展开「＋」菜单时柔化背景，统一弹窗的毛玻璃效果，调整扫码界面和模块图标。
 
 ## 5.0.4 - 2026-12-24
 
