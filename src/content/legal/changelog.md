@@ -12,6 +12,26 @@ order: 0
 
 ---
 
+## 5.1.0 - 2026-12-27
+
+### 变更
+- fix: stabilize header dot pattern and soften list tag colors
+- feat: polish detail association cards and home header visuals
+- fix: show linked autofill category without role concatenation
+- feat: use tinted variant cards with title capsules and dedupe OTP subtitle
+- feat: add theme-aware shadow to detail hero card
+- fix: wrap entry detail tags across lines
+- feat: remove hero and tag outlines on entry detail
+- feat: refine detail hero and association card visuals
+- fix: remove web badge and align detail card feedback
+- feat: refine entry detail external association cards
+- fix: complete Drive vault association and refine cloud sync UI
+- feat: use solid privacy cover and theme-aware window background
+- feat: unify Drive and WebDAV cloud sync engine
+- feat: unify Haze blur surfaces and batch tag selection
+- feat: add backdrop recede for home add menu
+- feat: refine popups, module icons and scan UI
+
 ## 5.0.4 - 2026-12-24
 
 - 密码生成器新增规律密码与随机口令，支持自定义分组格式、分隔符和词表；数字使用主题主色、特殊字符使用绿色展示。
