@@ -12,6 +12,15 @@ This changelog records features and fixes for the FAEVault Android client only. 
 
 ---
 
+## 5.1.1 - 2026-12-31
+
+- Tap the search icon to search. The last 12 queries persist across launches. Tap a chip to repeat a search, remove individual queries or clear the history.
+- Refined lock, unlock and card expansion animations and improved blur during page transitions.
+- Improved linked autofill details and compatibility with entries from the desktop app.
+- Updated cloud drive and WebDAV sync checks, cloud vault information retrieval and backup handling.
+
+---
+
 ## 5.1.0 - 2026-12-27
 
 - Show a single progress bar for cloud drive and WebDAV sync. Progress no longer moves backward when switching stages or retrying a transfer.
